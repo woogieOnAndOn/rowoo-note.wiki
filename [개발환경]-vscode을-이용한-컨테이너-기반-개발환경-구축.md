@@ -2,6 +2,7 @@
 고립된 개발환경(isolated development environment)를 구현 필요
 * 개발자간의 개발환경 차이로 인한 문제 해소
 * 배포시 환경(리눅스, Node 16)과 동일하게 구성하여 원활한 배포환경 구축
+<br/><br/>
 
 # 사용방법
 [참고 Visual Studio Code에서 Docker 컨테이너를 개발 환경으로 사용](https://docs.microsoft.com/ko-kr/training/modules/use-docker-container-dev-env-vs-code/)
